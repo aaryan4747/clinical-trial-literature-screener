@@ -1,0 +1,23 @@
+# Secrets and OAuth tokens (NEVER commit)
+.env
+secrets/
+credentials.json
+token.json
+*.pem
+*.key
+
+# Local runtime artifacts
+data/delivery_ledger.json
+data/faiss_index/
+
+# Python / uv / pytest
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.vscode/
+.DS_Store
