@@ -9,6 +9,7 @@ A multi-agent clinical literature screening, synthesis, and human-approved Gmail
 - **Evaluation Table, Test Results & Trace Capture Guide:** [docs/EVALUATION_REPORT.md](docs/EVALUATION_REPORT.md)
 - **Exported LangSmith Traces (Normal, Retry/Failover, Approved & Rejected Runs):** [docs/LANGSMITH_TRACES_EXPORT.md](docs/LANGSMITH_TRACES_EXPORT.md)
 - **5–10 Minute Walkthrough Script & Q&A:** [docs/WALKTHROUGH_SCRIPT.md](docs/WALKTHROUGH_SCRIPT.md)
+- **6-Slide Walkthrough Presentation (`.pptx`):** [docs/Clinical_Trial_Literature_Screener_Walkthrough.pptx](docs/Clinical_Trial_Literature_Screener_Walkthrough.pptx)
 - **Pre-Submission & Secret-Free ZIP Checklist:** [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)
 
 ---
