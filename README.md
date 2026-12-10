@@ -236,4 +236,4 @@ The automated offline suite (`tests/test_evaluation_suite.py`) verifies the scen
 5. **Alternative & Failure Investigated (1.5 min):** Explain choosing LangGraph over a raw Python loop/CrewAI, and show the `uncertain_do_not_resend` + Eligibility guardrail tests in `tests/test_evaluation_suite.py`.
 
 ### AI Coding Assistance Disclosure
-This prototype was designed and implemented interactively with AI coding assistance (Google Antigravity / Gemini) used for project scaffolding, Pydantic schema design, LangGraph wiring, Streamlit/CLI interfaces, and pytest evaluation harnesses. All screening rules, retrieval logic, error handling, and test results were reviewed and verified locally.
+This prototype was designed and implemented interactively with AI coding assistance (ChatGPT and Google Antigravity) used for project scaffolding, Pydantic schema design, LangGraph wiring, Streamlit/CLI interfaces, and pytest evaluation harnesses. All screening rules, retrieval logic, error handling, and test results were reviewed and verified locally.

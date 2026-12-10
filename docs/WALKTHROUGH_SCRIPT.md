@@ -55,7 +55,7 @@ Use this structured timeline (~8–9 minutes total) to present your approach, ar
 ## 8:30 – 9:30 | Limitations, Post-Test Improvements & Disclosure
 - **Limitations:** Abstract-only screening (no full-text PDFs), free-tier rate limits, and single-user local JSON delivery ledger.
 - **Improvements After Testing:** Deterministic `EligibilityAgent` guardrails, `uncertain_do_not_resend` ledger status, and disabling hidden SDK retries + adding model failover.
-- **AI Coding Assistance Disclosure:** Built interactively with AI coding assistance (Google Antigravity / Gemini) for scaffolding, Pydantic schemas, LangGraph orchestration, UIs, and pytest harnesses; all prompts, rules, failure investigations, and end-to-end runs were reviewed and verified locally.
+- **AI Coding Assistance Disclosure:** Built interactively with AI coding assistance (ChatGPT and Google Antigravity) for scaffolding, Pydantic schemas, LangGraph orchestration, UIs, and pytest harnesses; all prompts, rules, failure investigations, and end-to-end runs were reviewed and verified locally.
 
 ---
 
