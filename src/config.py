@@ -198,7 +198,7 @@ class GeminiStructuredClient:
             attempts += 1
             active_model = self.settings.gemini_model
             if (
-                attempts >= 2
+                attempts % 2 == 0
                 and self.settings.gemini_fallback_model
                 and self.settings.gemini_fallback_model != self.settings.gemini_model
             ):
